@@ -45,7 +45,7 @@ components:
 
     LoginRequest:
       type: object
-      required: [username, password]
+      required: [username, yearup26]
       properties:
         username:
           type: string
